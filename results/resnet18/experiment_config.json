@@ -1,0 +1,66 @@
+{
+    "model": "resnet18",
+    "checkpoint": "results/predictions/baseline_resnet18_run07.pth",
+    "device": "cuda",
+    "batch_size": 32,
+    "num_classes": 5,
+    "class_to_idx": {
+        "bird": 0,
+        "dog": 1,
+        "elephant": 2,
+        "giraffe": 3,
+        "horse": 4
+    },
+    "num_test_silhouettes": 400,
+    "image_size": [
+        224,
+        224
+    ],
+    "normalization": {
+        "mean": [
+            0.485,
+            0.456,
+            0.406
+        ],
+        "std": [
+            0.229,
+            0.224,
+            0.225
+        ]
+    },
+    "background": {
+        "levels": [
+            1,
+            2,
+            3
+        ],
+        "types_per_level": 5,
+        "seeds": [
+            42,
+            43,
+            44,
+            45,
+            46
+        ],
+        "coverage": 0.2,
+        "num_shapes": 36,
+        "min_gap": 2
+    },
+    "camouflage": {
+        "levels": [
+            0,
+            1,
+            2,
+            3
+        ],
+        "retention_ratios": {
+            "0": 1.0,
+            "1": 0.8,
+            "2": 0.5,
+            "3": 0.2
+        },
+        "contour_thickness": 3,
+        "sigma": 4,
+        "seed_method": "annotation_id"
+    }
+}
